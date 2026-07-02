@@ -1,0 +1,3 @@
+# Vivaldi AESA Concept: Initial Phase Software-Defined Phased Array Radar
+
+This repository contains the foundational architecture for a low-cost, software-defined phased array radar system that eliminates expensive analog microwave components by moving electronic beam-steering logic entirely into the software domain. Built on first-principles engineering, the project utilizes a modular array of custom 2.4 GHz Antipodal Vivaldi antennas connected to hardware-modified commercial RF transceivers, where multi-channel signal characteristics are captured simultaneously via microcontroller firmware and processed using Python DSP pipelines to achieve precise target angle-of-arrival tracking.
